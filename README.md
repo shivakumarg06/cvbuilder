@@ -13,6 +13,9 @@ cvbuilder/
 │   └── build_cv_3page.py # 3-page executive ATS edition
 ├── docs/
 │   └── ats_cv_draft.md   # Clean Markdown source/reference
+├── archive/
+│   └── 2024/             # Previous CV versions kept for historical reference
+│       └── Shiva_Kumar_G_Senior_DevOps_Engineer_CV_2024.pdf
 └── output/
     └── 2026/             # Exported PDF & DOCX deliverables (versioned alongside code)
         ├── Shiva_Kumar_G_Senior_Lead_Azure_Infrastructure_Engineer_2026.pdf
