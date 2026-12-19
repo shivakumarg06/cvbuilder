@@ -25,7 +25,7 @@ Senior Lead Azure Infrastructure & Automation Engineer with **16+ years of IT ex
 ## PROFESSIONAL EXPERIENCE
 
 ### Birlasoft — Bengaluru, Karnataka, India
-**Senior Lead – Azure Infrastructure & Automation Engineer** | Apr 2025 – Present
+**Project Lead – Cloud & Infrastructure Engineering** | Apr 2025 – Present
 *(Client: Sompo)*
 - Lead and mentor Azure/DevOps engineers (accelerating new-hire onboarding on SOPs and standards), co-designing architectures across **AI/ML, insurance, financial billing, web, and core platforms** while modernizing legacy systems.
 - Built the **IaC platform from scratch**—defining **naming conventions, Azure Policy, auditing, cost optimization, Resource Requirement Sheets, and an intake ticketing workflow**—for full multi-project lifecycle management.

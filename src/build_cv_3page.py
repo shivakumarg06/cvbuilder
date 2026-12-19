@@ -136,7 +136,7 @@ EXPERIENCE = [
         "company": "Birlasoft",
         "location": "Bengaluru, Karnataka, India",
         "dates": "Apr 2025 – Present",
-        "title": "Senior Lead – Azure Infrastructure & Automation Engineer",
+        "title": "Project Lead – Cloud & Infrastructure Engineering",
         "meta": "Client: Sompo",
         "groups": [
             (
