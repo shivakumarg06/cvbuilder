@@ -14,7 +14,11 @@ cvbuilder/
 ├── docs/
 │   └── ats_cv_draft.md   # Clean Markdown source/reference
 ├── archive/
-│   └── 2024/             # Previous CV versions kept for historical reference
+│   ├── 2019/
+│   │   └── SHIVA KUMAR_CV_DEVOPS.pdf
+│   ├── 2023/
+│   │   └── Shiva_Kumar_G_Senior_DevOps_Engineer_CV_2023.pdf
+│   └── 2024/
 │       └── Shiva_Kumar_G_Senior_DevOps_Engineer_CV_2024.pdf
 └── output/
     └── 2026/             # Exported PDF & DOCX deliverables (versioned alongside code)
